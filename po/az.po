@@ -1,0 +1,250 @@
+# Azerbaijani translation for Manuals.
+# Copyright (C) 2026 Manuals's COPYRIGHT HOLDER
+# This file is distributed under the same license as the Manuals package.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Manuals main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/manuals/issues\n"
+"POT-Creation-Date: 2026-09-21 15:16+0000\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/org.gnome.Manuals.desktop.in.in:2
+#: data/org.gnome.Manuals.metainfo.xml.in.in:9 src/manuals-application.c:239
+#: src/manuals-window.c:916 src/manuals-window.ui:6 src/manuals-window.ui:472
+#: src/manuals-window.ui:508
+msgid "Manuals"
+msgstr "Təlimatlar"
+
+#: data/org.gnome.Manuals.desktop.in.in:3
+msgid "Install, Browse, and Search Documentation"
+msgstr "Sənədləri quraşdırın, gözdən keçirin və axtarın"
+
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Manuals.desktop.in.in:13
+msgid "documentation;manuals;api;reference;docs;developer;"
+msgstr ""
+"sənədlər;təlimatlar;api;arayış;tərtibatçı;documentation;manuals;reference;docs;developer;"
+
+#: data/org.gnome.Manuals.desktop.in.in:18
+msgid "New Window"
+msgstr "Yeni pəncərə"
+
+#: data/org.gnome.Manuals.gschema.xml:6
+msgid "Width of sidebar in application pixels"
+msgstr "Yan panelin tətbiq pikselləri ilə eni"
+
+#: data/org.gnome.Manuals.gschema.xml:10
+msgid "Window dimensions"
+msgstr "Pəncərə ölçüləri"
+
+#: data/org.gnome.Manuals.gschema.xml:14
+msgid "Window is Maximized"
+msgstr "Pəncərə böyüdülüb"
+
+#: data/org.gnome.Manuals.metainfo.xml.in.in:10
+msgid "Read developer documentation"
+msgstr "Tərtibatçı sənədlərini oxuyun"
+
+#: data/org.gnome.Manuals.metainfo.xml.in.in:12
+msgid ""
+"Manuals indexes your developer manuals and provides robust browsing and "
+"searching capabilities."
+msgstr ""
+"“Təlimatlar” tərtibatçı təlimatlarınızı indeksləyir, geniş baxış və axtarış "
+"imkanları təqdim edir."
+
+#: data/org.gnome.Manuals.metainfo.xml.in.in:16
+msgid ""
+"It supports the devhelp documentation format used by many libraries "
+"integrating with the GTK platform."
+msgstr ""
+"O, GTK platforması ilə inteqrasiya olunan bir çox kitabxananın istifadə "
+"etdiyi devhelp sənəd formatını dəstəkləyir."
+
+#: data/org.gnome.Manuals.metainfo.xml.in.in:43
+msgid "Browse Documentation by SDK"
+msgstr "SDK üzrə sənədlərə baxış"
+
+#: data/org.gnome.Manuals.metainfo.xml.in.in:47
+msgid "Free Form Search"
+msgstr "Sərbəst axtarış"
+
+#: data/org.gnome.Manuals.metainfo.xml.in.in:51
+msgid "Install SDK Documentation"
+msgstr "SDK sənədlərinin quraşdırılması"
+
+#: data/org.gnome.Manuals.metainfo.xml.in.in:55
+msgid "Integrated Dark Mode"
+msgstr "Daxili tünd rejim"
+
+#: data/org.gnome.Manuals.metainfo.xml.in.in:59
+msgid "Mobile Search"
+msgstr "Mobil axtarış"
+
+#: data/org.gnome.Manuals.metainfo.xml.in.in:63
+msgid "Adaptable Documentation"
+msgstr "Uyğunlaşan sənədlər"
+
+#: src/manuals-application.c:249
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>"
+
+#: src/manuals-application.c:254
+msgid "Builder"
+msgstr "Builder"
+
+#: src/manuals-application.c:255
+msgid "Create GNOME Applications"
+msgstr "GNOME tətbiqləri yaradın"
+
+#: src/manuals-application.c:291
+msgid "Open a new Manuals window"
+msgstr "Yeni “Təlimatlar” pəncərəsi aç"
+
+#: src/manuals-bundle-dialog.c:161
+msgid "End of Life"
+msgstr "Dəstəyi bitib"
+
+#: src/manuals-bundle-dialog.c:171
+msgid "Install"
+msgstr "Quraşdır"
+
+#: src/manuals-bundle-dialog.ui:4
+msgid "Documentation"
+msgstr "Sənədlər"
+
+#: src/manuals-bundle-dialog.ui:28
+msgid "Loading SDKs…"
+msgstr "SDK-lar yüklənir…"
+
+#: src/manuals-bundle-dialog.ui:29
+msgid "Please wait while we locate the SDKs on your system"
+msgstr "Sisteminizdəki SDK-lar axtarılır, gözləyin"
+
+#: src/manuals-bundle-dialog.ui:41
+msgid "No SDKs Available"
+msgstr "Əlçatan SDK yoxdur"
+
+#: src/manuals-bundle-dialog.ui:42
+msgid "Your system is not configured to access any SDKs."
+msgstr "Sisteminiz heç bir SDK-ya giriş üçün konfiqurasiya edilməyib."
+
+#: src/manuals-bundle-dialog.ui:54
+msgid "Installed SDKs"
+msgstr "Quraşdırılmış SDK-lar"
+
+#: src/manuals-bundle-dialog.ui:67
+msgid "Available SDKs"
+msgstr "Əlçatan SDK-lar"
+
+#: src/manuals-bundle-dialog.ui:83
+msgid "Hide Legacy SDKs"
+msgstr "Köhnə SDK-ları gizlət"
+
+#: src/manuals-bundle-dialog.ui:95
+msgid "View Legacy SDKs"
+msgstr "Köhnə SDK-lara bax"
+
+#: src/manuals-install-button.c:110
+msgid "Installing Documentation"
+msgstr "Sənədlər quraşdırılır"
+
+#: src/manuals-install-button.ui:16
+msgid "_Install"
+msgstr "_Quraşdır"
+
+#: src/manuals-install-button.ui:31
+msgid "_Cancel"
+msgstr "İ_mtina et"
+
+#. translators: the first %u is replaced with the current position, the second
+#. with the number of search results
+#: src/manuals-search-entry.c:182
+#, c-format
+msgid "%u of %u"
+msgstr "%u / %u"
+
+#: src/manuals-search-entry.ui:14 src/manuals-window.ui:433
+msgid "Search"
+msgstr "Axtar"
+
+#: src/manuals-tab.c:150
+msgid "Open Link in New Tab"
+msgstr "Keçidi yeni vərəqədə aç"
+
+#: src/manuals-tab.c:156
+msgid "Open Link in New Window"
+msgstr "Keçidi yeni pəncərədə aç"
+
+#: src/manuals-tab.c:929
+msgid "Empty Page"
+msgstr "Boş səhifə"
+
+#: src/manuals-window.ui:104
+msgid "Loading…"
+msgstr "Yüklənir…"
+
+#: src/manuals-window.ui:105
+msgid "One moment please while we locate your documentation"
+msgstr "Sənədləriniz axtarılır, bir az gözləyin"
+
+#: src/manuals-window.ui:123
+msgid "Browse Documentation"
+msgstr "Sənədləri gözdən keçirin"
+
+#: src/manuals-window.ui:130
+msgid ""
+"• Press Ctrl+K to search for classes and more\n"
+"• Press Ctrl+T to open a new tab\n"
+"\n"
+"Or, press Ctrl+W to close the window"
+msgstr ""
+"• Sinifləri və digərlərini axtarmaq üçün Ctrl+K basın\n"
+"• Yeni vərəqə açmaq üçün Ctrl+T basın\n"
+"\n"
+"Və ya pəncərəni bağlamaq üçün Ctrl+W basın"
+
+#: src/manuals-window.ui:139
+msgid "Install Documentation…"
+msgstr "Sənədləri quraşdır…"
+
+#. Translators: This is a verb, not a noun
+#: src/manuals-window.ui:175
+msgid "Filter…"
+msgstr "Süz…"
+
+#. Translators: This is a verb, not a noun
+#: src/manuals-window.ui:400
+msgid "Toggle Sidebar"
+msgstr "Yan paneli aç/bağla"
+
+#: src/manuals-window.ui:425 src/manuals-window.ui:478
+#: src/manuals-window.ui:516 src/manuals-window.ui:545
+msgid "Main Menu"
+msgstr "Əsas menyu"
+
+#: src/manuals-window.ui:610 src/manuals-window.ui:639
+msgid "New _Tab"
+msgstr "Yeni _vərəqə"
+
+#: src/manuals-window.ui:615 src/manuals-window.ui:644
+msgid "New _Window"
+msgstr "Yeni _pəncərə"
+
+#: src/manuals-window.ui:621 src/manuals-window.ui:650
+msgid "_Install Documentation…"
+msgstr "Sənədləri _quraşdır…"
+
+#: src/manuals-window.ui:627 src/manuals-window.ui:656
+msgid "_About Manuals"
+msgstr "Təlimatlar _haqqında"
